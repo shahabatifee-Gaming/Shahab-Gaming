@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shahab Gaming</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+                                                body {
+                                                  background-color: black;
+                                                  color: white;
+                                                }
+
+                                               h1 {
+                                              color: lime;
+                                              font-size: 60px;
+                                              text-shadow: 0 0 10px lime, 0 0 20px lime, 0 0 40px lime;
+                                          }
+                                                }
+
+                                                p {
+                                                  color: cyan;
+                                                }
+                                                img {
+                                                  width: 500px;
+                                                  border-radius: 20px;
+                                                }
+                                                nav {
+                                                  background-color: #111;
+                                                  padding: 15px;
+                                                  text-align: center;
+                                                }
+
+                                                nav a {
+                                                  color: cyan;
+                                                  text-decoration: none;
+                                                  margin: 0 20px;
+                                                  font-size: 20px;
+                                                }
+                                                h2 {
+                                                  color: orange;
+                                                  margin-top: 30px;
+                                                  font-size: 35px;
+                                                }
+                                                ul {
+                                                  color: white;
+                                                  font-size: 24px;
+                                                  margin-left: 50px;
+                                                  margin-top: 20px;
+                                                }
+
+                                                li {
+                                                  margin: 10px 0;
+                                                }
+                                                footer {
+                                                  background-color: #111;
+                                                  color: gray;
+                                                  text-align: center;
+                                                  padding: 20px;
+                                                  margin-top: 50px;
+                                                  font-size: 18px;
+                                                }
+                                                button {
+                                                  background-color: lime;
+                                                  color: black;
+                                                  border: none;
+                                                  padding: 15px 30px;
+                                                  font-size: 20px;
+                                                  border-radius: 10px;
+                                                  cursor: pointer;
+                                                  font-weight: bold;
+                                                  box-shadow: 0 0 20px lime;
+                                                }
+
+                                                button:hover {
+                                                  background-color: cyan;
+                                                  box-shadow: 0 0 20px cyan;
+                                                }
+                                                a {
+                                        text-decoration: none;
+                                    }
+
+                                    a:hover {
+                                        color: lime;
+                                        text-shadow: 0 0 15px lime;
+                                    }
+                                    input {
+                                  padding: 12px 20px;
+                                  width: 300px;
+                                  border: 2px solid cyan;
+                                  border-radius: 10px;
+                                  background-color: #111;
+                                  color: white;
+                                  font-size: 18px;
+                                  margin: 20px;
+                                  box-shadow: 0 0 10px cyan;
+                              }
+
+                              input::placeholder {
+                                  color: gray;
+                              }
+                              h2 {
+                            color: gold;
+                            text-shadow: 0 0 15px gold;
+                        }
+                        .light-mode {
+                      background-color: white;
+                      color: black;
+                  }
+
+                  .light-mode nav {
+                      background-color: #f0f0f0;
+                  }
+
+                  .light-mode input {
+                      background-color: white;
+                      color: black;
+                      border: 2px solid #333;
+                  }
+
+                  .light-mode button {
+                      background-color: #333;
+                      color: white;
+                      box-shadow: none;
+                  }
+                  .hero {
+                background-image: url("banner.jpg");
+                background-size: cover;
+                background-position: center;
+                padding: 120px 20px;
+                text-align: center;
+                border-radius: 20px;
+                margin: 20px 0;
+            }
+
+            .hero h1 {
+                font-size: 60px;
+                color: gold;
+                text-shadow: 0 0 20px gold;
+            }
+
+            .hero p {
+                font-size: 24px;
+                color: white;
+                text-shadow: 0 0 10px cyan;
+            }
+            @media (max-width: 768px) {
+          h1 {
+              font-size: 40px;
+          }
+
+          p {
+              font-size: 18px;
+          }
+
+          .search-box {
+              flex-direction: column;
+              align-items: center;
+              gap: 15px;
+          }
+
+          .search-box input {
+              width: 90%;
+          }
+
+          .search-box button {
+              width: 90%;
+          }
+
+          .download-buttons {
+              flex-direction: column;
+              align-items: center;
+          }
+
+          .download-buttons a {
+              width: 90%;
+              text-align: center;
+          }
+
+          input {
+              width: 90%;
+          }
+
+          button {
+              width: 90%;
+          }
+      }
+    </style>
+  </head>
+  <body>
+    <button onclick="toggleTheme()" id="themeBtn">🌙 Night Mode</button>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Games</a>
+      <a href="#">reviews</a>
+      <a href="#">Contact</a>
+    </nav>
+    <section class="hero">
+      <h1>Welcome to Shahab Gaming</h1>
+      <p>The best place for gaming news, reviews, and tutorials.</p>
+    </section>
+    <input type="text" id="searchBox" placeholder="Search Games..." />
+    <button onclick="searchGame()">Search</button>
+    <h2>Login</h2>
+    <button onclick="logoutUser()">Logout</button>
+    <input type="text" id="username" placeholder="Username" />
+    <br /><br />
+
+    <input type="password" id="password" placeholder="password" />
+    <button onclick="togglePassword()">Show Password</button>
+    <br /><br />
+
+    <button onclick="loginUser()">Login</button>
+    <h2>Register</h2>
+    <input type="text" id="newUsername" placeholder="New Username" />
+    <br /><br />
+
+    <input type="password" id="newPassword" placeholder="New Password" />
+    <br /><br />
+
+    <button onclick="toggleTheme()">🌙 Toggle Theme</button>
+
+    <h1>Welcome to Shahab Gaming</h1>
+    <p>The best place for Gaming news, reviews, and tutorials.</p>
+    <img src="game.avif" alt="game img" />
+    <h2>popular Games</h2>
+    <ul>
+      <li>Pubg Mobail</li>
+      <li>GTA V</li>
+      <li>Call of Duty</li>
+      <li>Free Fire</li>
+      <li>Minecraft</li>
+    </ul>
+    <h2>Download Games</h2>
+
+    <a href="https://www.pubgmobile.com" target="_blank">
+      <button>Download PUBG Mobile</button>
+    </a>
+
+    <a href="https://www.rockstargames.com/gta-v" target="_blank">
+      <button>Download GTA V</button>
+    </a>
+
+    <a href="https://www.callofduty.com" target="_blank">
+      <button>Download Call of Duty</button>
+    </a>
+
+    <a href="https://ff.garena.com" target="_blank">
+      <button>Download Free Fire</button>
+    </a>
+
+    <a href="https://www.minecraft.net" target="_blank">
+      <button>Download Minecraft</button>
+    </a>
+    <h2>Contact Us</h2>
+
+    <p>Email: shahabatifee@gmail.com</p>
+    <p>YouTube: Shahab Gaming</p>
+    <p>Instagram: @shahabgaming</p>
+
+    <footer>
+      <p>&copy; 2026 Shahab Gaming. All Rights Reserved.</p>
+    </footer>
+    <script>
+      function registerUser() {
+        let username = document.getElementById("newUsername").value;
+        let password = document.getElementById("newPassword").value;
+
+        if (username == "" || password == "") {
+          alert("Please fill all fields.");
+        } else {
+          localStorage.setItem("username", username);
+          localStorage.setItem("password", password);
+
+          alert("Registration Successful! Welcome " + username);
+        }
+      }
+      function loginUser() {
+        let username = document.getElementById("username").value;
+        let password = document.getElementById("password").value;
+
+        let savedUsername = localStorage.getItem("username");
+        let savedPassword = localStorage.getItem("password");
+
+        if (username == savedUsername && password == savedPassword) {
+          alert("Login Successful! Welcome " + username);
+        } else {
+          alert("Wrong username or password!");
+        }
+      }
+      function searchGame() {
+        let game = document
+          .getElementById("searchBox")
+          .value.toLowerCase()
+          .trim();
+
+        if (game === "") {
+          alert("Please enter a game name.");
+        } else if (game.includes("pubg")) {
+          window.open("https://www.pubgmobile.com", "_blank");
+        } else if (game.includes("minecraft")) {
+          window.open("https://www.minecraft.net", "_blank");
+        } else if (game.includes("gta")) {
+          window.open("https://www.rockstargames.com/gta-v", "_blank");
+        } else if (game.includes("call of duty") || game.includes("cod")) {
+          window.open("https://www.callofduty.com", "_blank");
+        } else {
+          alert("Game not found.");
+        }
+      }
+      function logoutUser() {
+        localStorage.removeItem("username");
+        localStorage.removeItem("password");
+
+        alert("You have been logged out successfully.");
+      }
+      function toggleTheme() {
+        document.body.classList.toggle("light-mode");
+      }
+      function toggleTheme() {
+        document.body.classList.toggle("light-mode");
+
+        let btn = document.getElementById("themeBtn");
+
+        if (document.body.classList.contains("light-mode")) {
+          btn.innerHTML = "☀️ Day Mode";
+        } else {
+          btn.innerHTML = "🌙 Night Mode";
+        }
+      }
+    </script>
+    <audio controls autoplay loop>
+      <source src="game.wav" type="audio/wav" />
+      Your browser does not support the audio element.
+    </audio>
+  </body>
+</html>
